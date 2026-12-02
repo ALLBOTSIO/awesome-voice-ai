@@ -241,6 +241,7 @@ Call analysis, conversation intelligence, and quality assurance.
 | Tool | Type | Description |
 |------|------|-------------|
 | **[Botik](https://github.com/777genius/discord-meeting-assistant)** | Open Source | Self-hosted Discord meeting assistant: records voice calls, transcribes, summarizes, and answers questions about the meeting |
+| **[Agnost AI](https://agnost.ai/)** | Commercial | Production monitoring and online evals for voice agents (LiveKit, Vapi, Deepgram, Telnyx and more): judges each whole call transcript against plain-English patterns, finds failures and caller frustration, opens fixes as pull requests |
 | **[Gong](https://www.gong.io/)** | Commercial | Revenue intelligence, call recording, deal insights |
 | **[Chorus.ai](https://www.chorus.ai/)** | Commercial | Conversation intelligence for sales teams (ZoomInfo) |
 | **[Observe.AI](https://www.observe.ai/)** | Commercial | Contact center AI, real-time agent assist, QA automation |
