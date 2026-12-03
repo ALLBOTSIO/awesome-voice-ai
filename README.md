@@ -123,6 +123,7 @@ AI-powered speech synthesis — from real-time voices to studio-quality narratio
 | **[OpenEdAI Speech](https://github.com/matatonic/openedai-speech)** | 2k+ | AGPL | OpenAI API-compatible TTS server, drop-in replacement |
 | **[AllTalk TTS](https://github.com/erew123/alltalk_tts)** | 2k+ | AGPL | Multi-engine TTS server, text-generation-webui support |
 | **[AudioSmith](https://github.com/hehehai/AudioSmith)** | 260 | AGPL-3.0 | macOS app on Apple silicon running Qwen3-TTS, Kokoro, Chatterbox and VoxCPM2 locally with MLX; cloning, voice design, audiobooks, dubbing, OpenAI-compatible API and MCP server |
+| **[ASR Transcriber](https://github.com/Yang-YTY123/asr-transcriber)** | 2 | MIT | Offline Windows app: drag-and-drop audio/video to text and SRT, Qwen3-ASR or faster-whisper, one-click bootstrap |
 
 > [Full TTS comparison →](categories/text-to-speech/)
 
