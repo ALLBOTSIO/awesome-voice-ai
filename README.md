@@ -57,6 +57,7 @@ Platforms for building, deploying, and managing AI voice agents.
 | **[Bland AI](https://www.bland.ai/)** | Commercial | High-volume outbound voice agent platform | Purpose-built for sales campaigns, enterprise telephony |
 | **[Dvaarik](https://www.dvaarik.com/)** | Commercial | AI receptionist for voice, WhatsApp, Instagram, and web chat | White-label partner console, 22 scheduled Indian languages plus English, bookings and payment links |
 | **[LiveKit Agents](https://github.com/livekit/agents)** | Open Source | Real-time voice agent framework with WebRTC | Fully open source, plugin architecture, MCP support |
+| **[Linedesk](https://github.com/linedesk/linedesk)** | Open Source | Self-hostable AI phone receptionist built on LiveKit Agents | MIT, SIP via Telnyx or Twilio, calendar booking, transfers to a person, call inbox with transcripts, MCP server |
 | **[Hermes](https://www.buildwithhermes.com/)** | Commercial | Operating platform for AI voice agencies, white-label under the agency brand | Built-in CRM, campaign engine, per-client workspaces, usage billing, from $149/mo |
 | **[Synthflow](https://synthflow.ai/)** | Commercial | No-code voice agent builder | White-label, 200+ integrations, appointment booking |
 | **[VoiceDock](https://voicedock.ai/en)** | Commercial | EU-hosted voice agent platform for phone and web calls | REST API, Node.js SDK, hosted MCP server, bring-your-own-keys, €0.07/min plus models at cost |
@@ -298,6 +299,7 @@ Model Context Protocol (MCP) servers relevant to voice AI applications.
 | **[Voice Call MCP](https://github.com/popcornspace/voice-call-mcp-server)** | Initiate voice calls via Twilio + OpenAI | AI-initiated phone calls |
 | **[Whisper MCP](https://github.com/nichochar/brave-search-mcp)** | Speech-to-text transcription via MCP | Voice input for any MCP client |
 | **[Home Assistant MCP](https://github.com/homeassistant-ai/ha-mcp)** | Smart home control via MCP | Voice-controlled smart home |
+| **[Linedesk MCP](https://linedesk.ai/mcp)** | Read calls and transcripts, manage bookings, place outbound calls toward a goal | Let an AI assistant make and follow up on phone calls |
 | **[Spotify MCP](https://github.com/marcelmarais/spotify-mcp-server)** | Music playback and search via MCP | "Play my playlist" from any voice agent |
 | **[ContextAI MCP](https://github.com/indivatools/contextqa-skills/blob/4a67f1b297ba18f8253eaaf0f2195437965715b8/docs/contextai-mcp.md)** | Hosted OAuth MCP for configuring evaluations, starting runs and inspecting results | End-to-end testing of text and voice agents using scenarios, personas and metrics |
 | **[DialogBrain MCP](https://docs.dialogbrain.com/)** | Full agent platform via MCP at api.dialogbrain.com/mcp — dispatch calls, translators, agents | Launch a voice call on Telegram/WhatsApp/Meet from any MCP client |
