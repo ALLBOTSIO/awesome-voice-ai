@@ -311,6 +311,7 @@ Model Context Protocol (MCP) servers relevant to voice AI applications.
 > See **[Alexa-MCPs](https://github.com/ALLBOTSIO/Alexa-MCPs)** for the full 200-server directory of MCP servers optimized for voice assistants.
 
 ---
+| **[AIreceptionists.cc MCP](https://aireceptionists.cc/api/mcp)** | Hosted remote MCP server comparing 65 AI phone receptionists and answering services by published monthly cost at 300 calls, overages, HIPAA BAA, 2am emergency call handling, and integrations | Compare AI phone receptionists and answering services by trade and call volume from any MCP client |
 
 ## How Voice AI Architecture Works
 
