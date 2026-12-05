@@ -66,6 +66,7 @@ Platforms for building, deploying, and managing AI voice agents.
 | **[Voiceflow](https://www.voiceflow.com/)** | Commercial | Collaborative voice & chat AI agent builder | Visual builder, team collaboration, multi-channel |
 | **[Hamming AI](https://hamming.ai/)** | Commercial | Voice agent testing and evaluation platform | Automated QA, regression testing, performance scoring |
 | **[Inworld AI](https://inworld.ai/)** | Commercial | Character-driven voice AI for games and enterprise | Real-time animation, emotional intelligence, gaming SDK |
+| **[OnCrew](https://oncrew.ai/)** | Commercial | 24/7 AI phone receptionist built for home-service contractors (HVAC, plumbing, electrical, roofing, and field trades) | 14 built-in trade emergency safety profiles, live call transfers on every plan, Google/Outlook/Housecall Pro/Workiz/FieldEdge/Service Fusion sync, EN/ES, automatic next-tier bill cap, from $49/mo |
 | **[PlayAI](https://play.ai/)** | Commercial | Voice agent platform with ultra-realistic voices | Sub-200ms latency, voice cloning, custom models |
 | **[QuestionPunk](https://www.questionpunk.com/)** | Commercial | AI-moderated voice interviews for research studies, alongside survey questions | Browser interviews from a study link, follow-up questions based on answers, voice in 25 languages, response reports and cross-tabs |
 | **[Thoughtly](https://www.thoughtly.io/)** | Commercial | Enterprise voice agent with human-like conversations | No-code builder, CRM sync, call analytics |
