@@ -164,6 +164,7 @@ Transcription, real-time recognition, and audio understanding.
 | **[Off Grid AI Desktop](https://github.com/off-grid-ai/off-grid-ai-desktop)** | 33 | AGPL-3.0 | On-device voice dictation and transcription via Whisper.cpp, fully offline on Mac |
 | **[Oruk Fourier 2B](https://huggingface.co/oruk/oruk-fourier-2b)** | — | CC BY-NC 4.0 | 2.04B English ASR model (5.52% Open ASR v1.16.3 avg WER, 254x RTFx); BF16, GGUF, ONNX, MLX |
 | **[VoxtMini](https://github.com/hehehai/VoxtMini)** | 900+ | Apache 2.0 | macOS voice input: press a key in any app, local Qwen3-ASR or Whisper on MLX types at the cursor; optional clean-up, translation and rewriting |
+| **[Plainsay](https://github.com/conrader/plainsay)** | 27 | MIT | Native macOS menu bar dictation for Apple silicon (macOS 14+) with free offline WhisperKit & FluidAudio Parakeet transcription; optional Cloud (US$4/month or US$40/year, VAT included) |
 
 > [Full STT comparison →](categories/speech-to-text/)
 
