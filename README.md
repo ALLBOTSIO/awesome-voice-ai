@@ -92,6 +92,7 @@ AI-powered speech synthesis — from real-time voices to studio-quality narratio
 
 | Tool | Latency | Languages | Highlights |
 |------|---------|-----------|------------|
+| **[500Toolbox Text to Speech](https://www.500toolbox.com/tools/audio/tts-mp3)** | Not published | English (US, UK) | Free browser based text to speech with 44 voices, a multi paragraph studio, voice cloning and MP3 downloads |
 | **[ElevenLabs](https://elevenlabs.io/)** | <100ms | 70+ | Industry-leading quality, voice cloning, 11k+ voices |
 | **[Play.ht](https://play.ht/)** | <200ms | 60+ | Ultra-realistic, voice cloning, API + widget |
 | **[Deepgram Aura](https://deepgram.com/aura)** | <100ms | 10+ | Optimized for voice agents, streaming, low cost |
