@@ -105,6 +105,7 @@ AI-powered speech synthesis — from real-time voices to studio-quality narratio
 | **[CharaVox](https://charavox.com/)** | — | 6 | Character voices, voice cloning, role-specific pages (VoxCPM) |
 | **[Miragea](https://miragea.ai/)** | — | 10 | Voice cloning from 5-10s samples, multi-speaker voiceovers, subtitle transcription, REST API |
 | **[Lokutor](https://lokutor.com/)** | — | 9 | REST + WebSocket streaming synthesis, CPU-capable model (on-prem/edge deployable), 10 built-in voices |
+| **[Voicefinder](https://voicefinder.io/en/text-to-speech-api)** | — | 55+ | 800+ voices, emotion tags, multi-voice dialogue, REST + chunked streaming, 8 kHz WAV for telephony, Pipecat plugin, C2PA + watermark on every file |
 
 ### Open Source
 
@@ -307,6 +308,7 @@ Model Context Protocol (MCP) servers relevant to voice AI applications.
 | **[CallForMe](https://callforme.tel)** | Remote MCP server (callforme.tel/mcp) that phones US and Canadian businesses, works phone menus and hold, and returns a transcript plus answers | An agent gets quotes, books reservations or cancels services by phone |
 | **[VoiceDock MCP](https://doc.voicedock.ai/docs/integrations/mcp-server)** | Hosted MCP server at mcp.hmsovereign.com/mcp to manage VoiceDock assistants, calls, numbers and campaigns | Build and test phone voice agents from any MCP client |
 | **[call4me](https://github.com/skeptrunedev/call4me)** | Remote MCP server (OAuth) where an AI voice agent places phone calls to businesses for the user and reports the outcome | Book appointments, cancel subscriptions, and handle phone menus from Claude Code or Codex |
+| **[Voicefinder MCP](https://github.com/voicefinder-io/voicefinder-mcp)** | Official remote MCP server (api.voicefinder.io/mcp, OAuth or API key) for text to speech with 800+ voices, sound effects and music | Write, quote and generate voice-overs and dialogues from Claude, ChatGPT, Cursor or any MCP client |
 
 > See **[Alexa-MCPs](https://github.com/ALLBOTSIO/Alexa-MCPs)** for the full 200-server directory of MCP servers optimized for voice assistants.
 
