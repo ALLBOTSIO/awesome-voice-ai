@@ -80,6 +80,8 @@ Platforms for building, deploying, and managing AI voice agents.
 | **[Telofy](https://telofy.de/)** | Commercial | AI phone receptionist for businesses in Germany, from single practices to multi-location companies (German-language calls); REST API, signed webhooks, MCP server | Keeps the existing number via call forwarding, appointment booking via cal.com, order intake with kitchen printer, white-label for agencies, EU data processing |
 | **[Lokutor](https://lokutor.com/)** | Commercial | Full voice-agent pipeline (STT + LLM + TTS) with REST and WebSocket APIs | CPU-capable model (on-prem/edge deployable), GPU-hosted at scale, 10 built-in voices, 9 languages |
 
+| **[onprem-voice-assistant](https://github.com/kamalmosadegh/onprem-voice-assistant)** | Open Source | Self-hosted Spanish AI phone agent with local STT, LLM and TTS, document RAG with citations, SIP adapters and a dashboard (MIT, 0 stars at submission) | No cloud AI APIs; says so instead of inventing an answer when retrieval finds no source; demo/scaffold, not production-proven |
+
 > [Detailed comparison →](categories/voice-agents/)
 
 ---
