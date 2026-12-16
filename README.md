@@ -210,6 +210,7 @@ Open-source frameworks for building voice AI applications.
 | **[jargo](https://github.com/gojargo/jargo)** | 100+ | Go | Real-time voice agent framework: STT→LLM→TTS pipelines or speech-to-speech over WebRTC, WebSocket, LiveKit and telephony; turn-taking and barge-in. BSD-2-Clause |
 | **[Jev-Interaction](https://github.com/native-bond-lab/Jev-Interaction)** | 100+ | Python | Full-duplex turn-taking engine for STT→LLM→TTS agents; backchannels, barge-in and silences as plain-language decisions |
 | **[DuplexJev](https://github.com/adventists-ai/duplexjev)** | 10+ | Python | Turn detection and paralinguistic signals (end-of-turn, barge-in, emotion) from raw audio via a frozen speech LLM; LiveKit and Pipecat plugins. Apache-2.0 code, CC BY-NC weights |
+| **[pcm-recorder-worklet](https://github.com/kinverylong-ai/pcm-recorder-worklet)** | 0 | JavaScript | Browser AudioWorkletProcessor downsampling 48 kHz/44.1 kHz Float32 mic audio to 16 kHz Int16 PCM frames with zero-copy transfer, an RMS barge-in energy gate, and 0xFF WebSocket cancel helper. MIT |
 
 > [Full framework comparison →](categories/frameworks/)
 
