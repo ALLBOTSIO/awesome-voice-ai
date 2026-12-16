@@ -78,6 +78,7 @@ Platforms for building, deploying, and managing AI voice agents.
 | **[Pulse](https://pulsecorp.co)** | Commercial | AI-moderated customer interviews for market research, run by voice and other channels | Voice, video, text chat, phone call and WhatsApp interviews; free trial |
 | **[IrisAgent](https://irisagent.com/voice-ai/)** | Commercial | Customer service voice agents that layer onto existing telephony and helpdesks | Grounded in KB and ticket history, human handoff with context, AutoQA on 100% of calls, Zendesk/Salesforce/Intercom/Freshworks |
 | **[Telofy](https://telofy.de/)** | Commercial | AI phone receptionist for businesses in Germany, from single practices to multi-location companies (German-language calls); REST API, signed webhooks, MCP server | Keeps the existing number via call forwarding, appointment booking via cal.com, order intake with kitchen printer, white-label for agencies, EU data processing |
+| **[Helia](https://helia-voice.com/en)** | Commercial | AI voice agent that answers business calls inside an existing PBX | Built in Italy, acts in CRM/ERP/ticketing systems, transfers with transcript and recap, about 50 languages, EU data processing |
 | **[Lokutor](https://lokutor.com/)** | Commercial | Full voice-agent pipeline (STT + LLM + TTS) with REST and WebSocket APIs | CPU-capable model (on-prem/edge deployable), GPU-hosted at scale, 10 built-in voices, 9 languages |
 
 > [Detailed comparison →](categories/voice-agents/)
