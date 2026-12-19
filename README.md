@@ -147,6 +147,7 @@ Transcription, real-time recognition, and audio understanding.
 | **[Amazon Transcribe](https://aws.amazon.com/transcribe/)** | <12% | 100+ | Medical, call analytics, volume discounts to 67% |
 | **[Velma Transcribe (Modulate)](https://www.modulate.ai/api/speech-to-text)** | 14.9% (AMI) | 50+ | Batch and streaming, diarization, emotion and accent detection, PII redaction |
 | **[SayDart](https://saydart.com/)** | — | 30 | Desktop AI voice dictation for Windows and macOS: hold a key, speak, polished text in any app |
+| **[Shema](https://shema.agmonp.com/en.html?ref=github&utm_campaign=EXP-003)** | — | EN, HE | Local Android-to-Windows conversation transcription and daily summaries using Whisper and ivrit.ai over home Wi-Fi with no cloud server (14-day free trial, $29/year) |
 | **[Oruk Speech API (Fourier 2B)](https://oruk.ai/docs)** | 5.52% (Open ASR) | English | Batch OpenAI-compatible REST API at $0.0080/min ($0.48/hr), 2.04B Qwen3-ASR architecture |
 
 ### Open Source
