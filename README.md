@@ -105,6 +105,7 @@ AI-powered speech synthesis — from real-time voices to studio-quality narratio
 | **[CharaVox](https://charavox.com/)** | — | 6 | Character voices, voice cloning, role-specific pages (VoxCPM) |
 | **[Miragea](https://miragea.ai/)** | — | 10 | Voice cloning from 5-10s samples, multi-speaker voiceovers, subtitle transcription, REST API |
 | **[Lokutor](https://lokutor.com/)** | — | 9 | REST + WebSocket streaming synthesis, CPU-capable model (on-prem/edge deployable), 10 built-in voices |
+| **[60db Kaak](https://60db.ai/text-to-speech)** | <200ms | 30 | 500+ voices, streaming WebSocket API, voice cloning, free plan with 3,000 credits |
 
 ### Open Source
 
@@ -148,6 +149,7 @@ Transcription, real-time recognition, and audio understanding.
 | **[Velma Transcribe (Modulate)](https://www.modulate.ai/api/speech-to-text)** | 14.9% (AMI) | 50+ | Batch and streaming, diarization, emotion and accent detection, PII redaction |
 | **[SayDart](https://saydart.com/)** | — | 30 | Desktop AI voice dictation for Windows and macOS: hold a key, speak, polished text in any app |
 | **[Oruk Speech API (Fourier 2B)](https://oruk.ai/docs)** | 5.52% (Open ASR) | English | Batch OpenAI-compatible REST API at $0.0080/min ($0.48/hr), 2.04B Qwen3-ASR architecture |
+| **[60db Garuda](https://60db.ai/speech-to-text)** | — | 40+ | Real-time WebSocket and file transcription, REST API, same account as 60db TTS |
 
 ### Open Source
 
