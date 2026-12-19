@@ -247,6 +247,7 @@ Call analysis, conversation intelligence, and quality assurance.
 | **[Callrail](https://www.callrail.com/)** | Commercial | Call tracking, conversation analytics, lead attribution |
 | **[Symbl.ai](https://symbl.ai/)** | Commercial | Real-time conversation intelligence API, sentiment, topics |
 | **[Hamming AI](https://hamming.ai/)** | Commercial | Voice agent testing platform, automated regression testing |
+| **[VoiceTrim](https://voicetrim.ai/docs)** | Commercial | Cost reporting per voice agent, with prompt caching and reuse of repeated speech, for Vapi, LiveKit and Pipecat; model costs only on Retell |
 
 > [Full analytics comparison →](categories/voice-analytics/)
 
