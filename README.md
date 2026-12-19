@@ -282,6 +282,7 @@ Major voice assistant ecosystems and their developer tools.
 | **[Open WebUI](https://github.com/open-webui/open-webui)** | Open Source | Self-hosted AI with voice, 124k+ stars, offline capable |
 | **[Thursday](https://github.com/cgoinglove/thursday)** | Open Source | Voice assistant on OpenAI GPT-Live; background bots with a real browser and a shell keep working while the call goes on, MIT |
 | **[Home Assistant Voice](https://www.home-assistant.io/voice_control/)** | Open Source | Privacy-focused voice control for smart home |
+| **[PTALK](https://en.ptalkai.com/)** | Hardware / OEM | Multilingual AI voice hardware platform for interactive audio guides, companion devices, and 4G pocket translators |
 
 > [Full platform comparison →](categories/voice-platforms/)
 
