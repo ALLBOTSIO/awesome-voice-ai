@@ -247,6 +247,7 @@ Call analysis, conversation intelligence, and quality assurance.
 | **[Callrail](https://www.callrail.com/)** | Commercial | Call tracking, conversation analytics, lead attribution |
 | **[Symbl.ai](https://symbl.ai/)** | Commercial | Real-time conversation intelligence API, sentiment, topics |
 | **[Hamming AI](https://hamming.ai/)** | Commercial | Voice agent testing platform, automated regression testing |
+| **[regf-guard](https://github.com/bradyuan/regf-guard)** | Open Source | Deterministic compliance checks for AI voice agents: Reg F/FDCPA (collections) and TCPA (outbound sales) pre-dial and mid-call checks, plus 18 mid-call test scenarios with a transcript scorer |
 
 > [Full analytics comparison →](categories/voice-analytics/)
 
