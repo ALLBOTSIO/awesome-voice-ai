@@ -295,6 +295,7 @@ Model Context Protocol (MCP) servers relevant to voice AI applications.
 |--------|-------------|----------------|
 | **[Retell AI MCP](https://github.com/nichochar/retell-mcp-server)** | Manage Retell AI voice agents via MCP | Build and deploy voice agents from any MCP client |
 | **[ElevenLabs MCP](https://github.com/elevenlabs/elevenlabs-mcp)** | Text-to-speech and voice cloning via MCP | Generate speech from any AI assistant |
+| **[FishMCP](https://github.com/AceDataCloud/FishMCP)** | Python MCP server for Fish Audio voice models (MIT, 1 star) with metered synthesis through Ace Data Cloud | Preview available voice models, synthesize text and retrieve multiple narration jobs by ID |
 | **[Voice Call MCP](https://github.com/popcornspace/voice-call-mcp-server)** | Initiate voice calls via Twilio + OpenAI | AI-initiated phone calls |
 | **[Whisper MCP](https://github.com/nichochar/brave-search-mcp)** | Speech-to-text transcription via MCP | Voice input for any MCP client |
 | **[Home Assistant MCP](https://github.com/homeassistant-ai/ha-mcp)** | Smart home control via MCP | Voice-controlled smart home |
