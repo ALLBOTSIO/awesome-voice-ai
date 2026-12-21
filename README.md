@@ -247,6 +247,7 @@ Call analysis, conversation intelligence, and quality assurance.
 | **[Callrail](https://www.callrail.com/)** | Commercial | Call tracking, conversation analytics, lead attribution |
 | **[Symbl.ai](https://symbl.ai/)** | Commercial | Real-time conversation intelligence API, sentiment, topics |
 | **[Hamming AI](https://hamming.ai/)** | Commercial | Voice agent testing platform, automated regression testing |
+| **[Velma synthetic voice call screening](https://github.com/modulate-ai/velma-synthetic-voice-call-screening)** | Open Source | Python service for Twilio Media Streams that screens live calls for AI-generated and cloned voices and routes each call to allow, review, or block |
 
 > [Full analytics comparison →](categories/voice-analytics/)
 
