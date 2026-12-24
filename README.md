@@ -262,6 +262,7 @@ Voice-activated shopping, ordering, and payments.
 | **[Google Shopping Actions](https://shopping.google.com/)** | Platform | Voice commerce through Google Assistant |
 | **[Ringly.io](https://www.ringly.io/)** | Commercial | AI phone agent for e-commerce, abandoned cart recovery |
 | **[PolyAI](https://poly.ai/)** | Commercial | Enterprise voice assistants for ordering and booking |
+| **[Chargezen Concierge](https://chargezen.com/concierge)** | Commercial | Self-serve inbound & outbound AI voice agents in 25 languages with business numbers, porting, warm human transfer, unified omnichannel inbox, and HIPAA/PCI compliance ($20/mo Starter, $199/mo Pro) |
 | **[SoundHound](https://www.soundhound.com/)** | Commercial | Voice AI for restaurants, automotive, hospitality |
 
 > [Full voice commerce comparison →](categories/voice-commerce/)
