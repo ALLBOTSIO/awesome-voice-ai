@@ -282,6 +282,7 @@ Major voice assistant ecosystems and their developer tools.
 | **[Open WebUI](https://github.com/open-webui/open-webui)** | Open Source | Self-hosted AI with voice, 124k+ stars, offline capable |
 | **[Thursday](https://github.com/cgoinglove/thursday)** | Open Source | Voice assistant on OpenAI GPT-Live; background bots with a real browser and a shell keep working while the call goes on, MIT |
 | **[Home Assistant Voice](https://www.home-assistant.io/voice_control/)** | Open Source | Privacy-focused voice control for smart home |
+| **[Cue by Sophon](https://heycue.io)** | Desktop Assistant | macOS & Windows on-device voice dictation and bot-free meeting transcription (permanent $0 Free plan · 200 AI credits/day; featured in DeepMind Gemmaverse) |
 
 > [Full platform comparison →](categories/voice-platforms/)
 
@@ -382,6 +383,7 @@ If this list helps you, star it so others can find it too.
 - **[Alexa-MCPs](https://github.com/ALLBOTSIO/Alexa-MCPs)** — 200 MCP servers for voice assistants
 - **[awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers)** — 84k+ star MCP directory
 - **[awesome-ai-agents-2026](https://github.com/caramaschiHG/awesome-ai-agents-2026)** — 300+ AI agent resources
+- **[voice-agent-benchmark-landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape)** — MIT/CC0 source-audited catalog of 16 open voice-agent, ASR, and full-duplex speech benchmarks (Zenodo DOI 10.5281/zenodo.25570051)
 
 ---
 
