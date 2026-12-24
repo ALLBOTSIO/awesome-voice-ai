@@ -105,6 +105,7 @@ AI-powered speech synthesis — from real-time voices to studio-quality narratio
 | **[CharaVox](https://charavox.com/)** | — | 6 | Character voices, voice cloning, role-specific pages (VoxCPM) |
 | **[Miragea](https://miragea.ai/)** | — | 10 | Voice cloning from 5-10s samples, multi-speaker voiceovers, subtitle transcription, REST API |
 | **[Lokutor](https://lokutor.com/)** | — | 9 | REST + WebSocket streaming synthesis, CPU-capable model (on-prem/edge deployable), 10 built-in voices |
+| **[LOVO AI](https://lovoai.app/)** | — | 85 | Browser voice studio with 655+ voices, Expressive Tone controls, Multi-Speaker Dialogue in 1 MP3, voice cloning, local browser video editor, and $1.90 One-Time Passes |
 
 ### Open Source
 
