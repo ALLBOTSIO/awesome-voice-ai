@@ -307,6 +307,7 @@ Model Context Protocol (MCP) servers relevant to voice AI applications.
 | **[CallForMe](https://callforme.tel)** | Remote MCP server (callforme.tel/mcp) that phones US and Canadian businesses, works phone menus and hold, and returns a transcript plus answers | An agent gets quotes, books reservations or cancels services by phone |
 | **[VoiceDock MCP](https://doc.voicedock.ai/docs/integrations/mcp-server)** | Hosted MCP server at mcp.hmsovereign.com/mcp to manage VoiceDock assistants, calls, numbers and campaigns | Build and test phone voice agents from any MCP client |
 | **[call4me](https://github.com/skeptrunedev/call4me)** | Remote MCP server (OAuth) where an AI voice agent places phone calls to businesses for the user and reports the outcome | Book appointments, cancel subscriptions, and handle phone menus from Claude Code or Codex |
+| **[fone.me MCP](https://github.com/spearisa/fone-mcp)** | Hosted MCP server at www.fone.me/mcp (no API key): finds local businesses and people, messages the AI agents that answer their calls, and has fone.me phone a business for the user | Get a quote, check availability or book by phone from Claude, ChatGPT or Cursor |
 
 > See **[Alexa-MCPs](https://github.com/ALLBOTSIO/Alexa-MCPs)** for the full 200-server directory of MCP servers optimized for voice assistants.
 
