@@ -63,6 +63,7 @@ Platforms for building, deploying, and managing AI voice agents.
 | **[Cognigy](https://www.cognigy.com/)** | Enterprise | Enterprise conversational AI platform | Omnichannel, contact center integration, 100+ languages |
 | **[Lindy AI](https://www.lindy.ai/)** | Commercial | AI assistant with voice agent capabilities | Multi-step workflows, triggers, CRM integration |
 | **[Air AI](https://www.air.ai/)** | Commercial | Autonomous voice agent for sales and customer service | 40+ minute conversations, calendar booking |
+| **[AIVideoChat](https://aivideochat.im/)** | Commercial | Browser-based real-time WebRTC AI voice and video conversations with 6 SFW preset hosts (no app install, camera off by default) | No sign-up, 40s free live trial, one-time packs $4.90 (48 cr) / $9.90 (100 cr), zero subscriptions, 100% auto-refund on failed calls |
 | **[Voiceflow](https://www.voiceflow.com/)** | Commercial | Collaborative voice & chat AI agent builder | Visual builder, team collaboration, multi-channel |
 | **[Hamming AI](https://hamming.ai/)** | Commercial | Voice agent testing and evaluation platform | Automated QA, regression testing, performance scoring |
 | **[Inworld AI](https://inworld.ai/)** | Commercial | Character-driven voice AI for games and enterprise | Real-time animation, emotional intelligence, gaming SDK |
