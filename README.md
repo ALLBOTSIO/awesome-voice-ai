@@ -79,6 +79,7 @@ Platforms for building, deploying, and managing AI voice agents.
 | **[IrisAgent](https://irisagent.com/voice-ai/)** | Commercial | Customer service voice agents that layer onto existing telephony and helpdesks | Grounded in KB and ticket history, human handoff with context, AutoQA on 100% of calls, Zendesk/Salesforce/Intercom/Freshworks |
 | **[Telofy](https://telofy.de/)** | Commercial | AI phone receptionist for businesses in Germany, from single practices to multi-location companies (German-language calls); REST API, signed webhooks, MCP server | Keeps the existing number via call forwarding, appointment booking via cal.com, order intake with kitchen printer, white-label for agencies, EU data processing |
 | **[Lokutor](https://lokutor.com/)** | Commercial | Full voice-agent pipeline (STT + LLM + TTS) with REST and WebSocket APIs | CPU-capable model (on-prem/edge deployable), GPU-hosted at scale, 10 built-in voices, 9 languages |
+| **[Vendo AI](https://vendo-ai.com/digital-employees/phone-sales-manager/)** | Commercial | Digital employees (AI agents that do a whole job), including a phone sales manager that makes sales calls in a natural voice from your script | A website assistant talks to visitors by chat and voice, a meeting assistant joins Google Meet and Zoom calls, free to start |
 
 > [Detailed comparison →](categories/voice-agents/)
 
