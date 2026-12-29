@@ -241,6 +241,7 @@ Call analysis, conversation intelligence, and quality assurance.
 | Tool | Type | Description |
 |------|------|-------------|
 | **[Botik](https://github.com/777genius/discord-meeting-assistant)** | Open Source | Self-hosted Discord meeting assistant: records voice calls, transcribes, summarizes, and answers questions about the meeting |
+| **[VoiceAIEval](https://github.com/Heavenbuildslab/voice-ai-pricing-benchmark)** | Open Source | Independent MIT JSON pricing dataset and 5-factor monthly cost calculator auditing Vapi, Retell AI, ElevenAgents, Deepgram, Murf, Speechify, JustCall, and RunPod (https://voiceaieval.com/) |
 | **[Gong](https://www.gong.io/)** | Commercial | Revenue intelligence, call recording, deal insights |
 | **[Chorus.ai](https://www.chorus.ai/)** | Commercial | Conversation intelligence for sales teams (ZoomInfo) |
 | **[Observe.AI](https://www.observe.ai/)** | Commercial | Contact center AI, real-time agent assist, QA automation |
