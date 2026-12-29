@@ -81,6 +81,7 @@ Platforms for building, deploying, and managing AI voice agents.
 | **[Lokutor](https://lokutor.com/)** | Commercial | Full voice-agent pipeline (STT + LLM + TTS) with REST and WebSocket APIs | CPU-capable model (on-prem/edge deployable), GPU-hosted at scale, 10 built-in voices, 9 languages |
 
 > [Detailed comparison →](categories/voice-agents/)
+| **[AIVideoCall.org](https://aivideocall.org/)** | Freemium | Live 1-on-1 browser AI video and voice calling with camera-off default | Daily 30s free voice call, zero biometric training, no subscription |
 
 ---
 
