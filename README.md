@@ -81,6 +81,7 @@ Platforms for building, deploying, and managing AI voice agents.
 | **[Lokutor](https://lokutor.com/)** | Commercial | Full voice-agent pipeline (STT + LLM + TTS) with REST and WebSocket APIs | CPU-capable model (on-prem/edge deployable), GPU-hosted at scale, 10 built-in voices, 9 languages |
 
 > [Detailed comparison →](categories/voice-agents/)
+| **[VideoChat.im](https://videochat.im/)** | Freemium | Directory and live browser-based AI voice & video chat tester | No sign-up required, safety & no-download comparisons |
 
 ---
 
