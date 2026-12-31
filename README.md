@@ -247,6 +247,7 @@ Call analysis, conversation intelligence, and quality assurance.
 | **[Callrail](https://www.callrail.com/)** | Commercial | Call tracking, conversation analytics, lead attribution |
 | **[Symbl.ai](https://symbl.ai/)** | Commercial | Real-time conversation intelligence API, sentiment, topics |
 | **[Hamming AI](https://hamming.ai/)** | Commercial | Voice agent testing platform, automated regression testing |
+| **[velma-pii-redaction-gateway](https://github.com/modulate-ai/velma-pii-redaction-gateway)** | Open Source | Gateway that redacts PII and PHI from live call audio and transcripts using Modulate's Velma API |
 
 > [Full analytics comparison →](categories/voice-analytics/)
 
