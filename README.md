@@ -92,6 +92,7 @@ AI-powered speech synthesis — from real-time voices to studio-quality narratio
 
 | Tool | Latency | Languages | Highlights |
 |------|---------|-----------|------------|
+| **[AI Voicer](https://aivoicer.org/)** | — | — | Browser voice studio; text-to-speech, voice cloning, voice changing, and transcription |
 | **[ElevenLabs](https://elevenlabs.io/)** | <100ms | 70+ | Industry-leading quality, voice cloning, 11k+ voices |
 | **[Play.ht](https://play.ht/)** | <200ms | 60+ | Ultra-realistic, voice cloning, API + widget |
 | **[Deepgram Aura](https://deepgram.com/aura)** | <100ms | 10+ | Optimized for voice agents, streaming, low cost |
